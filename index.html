@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HRTMN | Musica y Buenas Vibras</title>
+    <meta name="description"
+        content="HRTMN - International DJ bringing Bachata & Merengue vibes from TikTok Live to clubs worldwide. Musica y Buenas Vibras.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://teamhrtmn.nl">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="HRTMN | Musica y Buenas Vibras">
+    <meta property="og:description"
+        content="International DJ bringing Bachata & Merengue vibes from TikTok Live to clubs worldwide.">
+    <meta property="og:url" content="https://teamhrtmn.nl">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://teamhrtmn.nl/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="HRTMN - Musica y Buenas Vibras">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HRTMN | Musica y Buenas Vibras">
+    <meta name="twitter:description"
+        content="International DJ bringing Bachata & Merengue vibes from TikTok Live to clubs worldwide.">
+    <meta name="twitter:image" content="https://teamhrtmn.nl/og-image.png">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#E91E8C" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="keywords"
+        content="HRTMN, DJ, Bachata, Merengue, Latin Music, TikTok DJ, Dominican Music, Spanish Music, Netherlands DJ, International DJ, Bachata DJ, Merengue DJ">
+    <meta name="author" content="Team HRTMN">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Dutch, English, Spanish, German">
+
+    <!-- Language Alternatives -->
+    <link rel="alternate" hreflang="nl" href="https://teamhrtmn.nl/">
+    <link rel="alternate" hreflang="en" href="https://teamhrtmn.nl/">
+    <link rel="alternate" hreflang="es" href="https://teamhrtmn.nl/">
+    <link rel="alternate" hreflang="de" href="https://teamhrtmn.nl/">
+    <link rel="alternate" hreflang="x-default" href="https://teamhrtmn.nl/">
+
+    <!-- Additional Open Graph -->
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:site_name" content="HRTMN">
+
+    <!-- Twitter Additional -->
+    <meta name="twitter:site" content="@hrtmnofficial">
+    <meta name="twitter:creator" content="@hrtmnofficial">
+
+    <!-- Mobile Web App -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="HRTMN">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- Performance - DNS Prefetch -->
+    <link rel="dns-prefetch" href="https://tiktok.com">
+    <link rel="dns-prefetch" href="https://instagram.com">
+    <link rel="dns-prefetch" href="https://youtube.com">
+    <link rel="preconnect" href="https://open.spotify.com">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            /* Colors */
+            --primary: #E91E8C;
+            --secondary: #8B5CF6;
+            --accent: #06B6D4;
+
+            /* Glass Effects - Enhanced for visibility */
+            --glass-bg-light: rgba(255, 255, 255, 0.15);
+            --glass-bg-dark: rgba(255, 255, 255, 0.08);
+            --glass-border-light: rgba(0, 0, 0, 0.15);
+            --glass-border-dark: rgba(255, 255, 255, 0.2);
+            --glass-blur: 30px;
+
+            /* Spacing */
+            --space-sm: 16px;
+            --space-md: 24px;
+            --space-lg: 40px;
+            --space-xl: 64px;
+
+            /* Border Radius */
+            --radius-md: 20px;
+            --radius-lg: 28px;
+            --radius-full: 9999px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        /* ===== LIGHT MODE (DEFAULT) ===== */
+        body {
+            background: #ffffff;
+            color: #1a1a2e;
+        }
+
+        /* ===== DARK MODE ===== */
+        body.dark {
+            background: #000000;
+            color: #ffffff;
+        }
+
+        /* ===== MAIN LAYOUT ===== */
+        .main-container {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content-wrapper {
+            max-width: 540px;
+            margin: 0 auto;
+            padding: 0 var(--space-md);
+            width: 100%;
+        }
+
+        /* ===== GLASSMORPHISM CARD - ENHANCED ===== */
+        .glass-card {
+            backdrop-filter: blur(var(--glass-blur)) saturate(180%);
+            -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(180%);
+            border-radius: var(--radius-lg);
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+
+
+        /* Light mode glass - more visible */
+        body:not(.dark) .glass-card {
+            background: var(--glass-bg-light);
+            border: 1.5px solid var(--glass-border-light);
+            box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.12),
+                0 1px 0 rgba(255, 255, 255, 0.6) inset;
+        }
+
+        /* Dark mode glass - more visible */
+        body.dark .glass-card {
+            background: var(--glass-bg-dark);
+            border: 1.5px solid var(--glass-border-dark);
+            box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.6),
+                0 1px 0 rgba(255, 255, 255, 0.15) inset;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-4px);
+        }
+
+        body:not(.dark) .glass-card:hover {
+            box-shadow:
+                0 16px 48px rgba(233, 30, 140, 0.15),
+                0 1px 0 rgba(255, 255, 255, 0.8) inset;
+        }
+
+        body.dark .glass-card:hover {
+            box-shadow:
+                0 16px 48px rgba(233, 30, 140, 0.25),
+                0 1px 0 rgba(255, 255, 255, 0.2) inset;
+        }
+
+        /* ===== HEADER & LOGO ===== */
+        header {
+            padding: var(--space-lg) var(--space-md) var(--space-sm);
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+        }
+
+        .logo-img {
+            height: 150px;
+            width: auto;
+            transition: transform 0.3s ease, filter 0.3s ease;
+            animation: gentle-pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes gentle-pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        body:not(.dark) .logo-img {
+            filter: invert(1);
+        }
+
+        body.dark .logo-img {
+            filter: none;
+        }
+
+        /* ===== GRADIENT TEXT ===== */
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 50%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            line-height: 1.1;
+        }
+
+        /* ===== CTA BUTTON - MOVED TO HERO ===== */
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            padding: 18px 44px;
+            border: none;
+            border-radius: var(--radius-full);
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            font-family: inherit;
+            font-size: 1.05rem;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: 0 8px 32px rgba(233, 30, 140, 0.4);
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+            margin-top: var(--space-md);
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(233, 30, 140, 0.5);
+        }
+
+        .live-indicator {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .live-dot {
+            width: 10px;
+            height: 10px;
+            background: #ff3b3b;
+            border-radius: 50%;
+            box-shadow: 0 0 12px rgba(255, 59, 59, 0.8);
+            animation: pulse-live 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-live {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.7;
+                transform: scale(1.1);
+            }
+        }
+
+        /* ===== SECTION TITLE ===== */
+        .section-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            text-align: center;
+            margin-bottom: var(--space-md);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-sm);
+        }
+
+        body:not(.dark) .section-title {
+            color: rgba(0, 0, 0, 0.6);
+        }
+
+        body.dark .section-title {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .section-title::before,
+        .section-title::after {
+            content: '';
+            flex: 1;
+            max-width: 60px;
+            height: 1px;
+        }
+
+        body:not(.dark) .section-title::before,
+        body:not(.dark) .section-title::after {
+            background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.2), transparent);
+        }
+
+        body.dark .section-title::before,
+        body.dark .section-title::after {
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        }
+
+        /* ===== LANDMARK BUTTONS - 4K WITH GRADIENT ===== */
+        .landmarks-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-sm);
+            max-width: 300px;
+            margin: 0 auto var(--space-md);
+        }
+
+        .landmark-btn {
+            position: relative;
+            aspect-ratio: 1;
+            width: 100%;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+            background-size: cover;
+            background-position: center;
+            border: 2px solid transparent;
+        }
+
+        /* Gradient overlay on buttons */
+        .landmark-btn::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(233, 30, 140, 0.7) 0%, rgba(139, 92, 246, 0.7) 50%, rgba(6, 182, 212, 0.7) 100%);
+            z-index: 1;
+            transition: opacity 0.3s ease;
+        }
+
+        .landmark-btn:hover::before {
+            opacity: 0.85;
+        }
+
+        .landmark-btn .status-icon {
+            position: absolute !important;
+            top: 50% !important;
+            left: 50% !important;
+            right: auto !important;
+            bottom: auto !important;
+            transform: translate(-50%, -50%) !important;
+            font-size: 6rem !important;
+            line-height: 1 !important;
+            z-index: 2 !important;
+            filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.9)) !important;
+            text-shadow: 0 0 30px rgba(255, 0, 0, 0.6) !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .landmark-btn:hover {
+            transform: scale(1.05) translateY(-2px);
+            border-color: rgba(233, 30, 140, 0.5);
+            box-shadow: 0 8px 24px rgba(233, 30, 140, 0.3);
+        }
+
+        /* Fixed Popup Styling - Guaranteed Visibility */
+        .landmark-popup-overlay {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            background: rgba(10, 10, 10, 0.95);
+            padding: 30px 50px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+            z-index: 99999;
+            text-align: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .landmark-popup-overlay.active {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+            pointer-events: auto;
+        }
+
+        .popup-year {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #E91E8C 0%, #38BDF8 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.1;
+            margin-bottom: 5px;
+        }
+
+        .popup-label {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.1rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Close overlay background */
+        .popup-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 99998;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .popup-backdrop.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* ===== DESCRIPTION TEXT ===== */
+        .description {
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.75;
+            margin-bottom: var(--space-md);
+            font-weight: 400;
+        }
+
+        body:not(.dark) .description {
+            color: rgba(0, 0, 0, 0.7);
+        }
+
+        body.dark .description {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* ===== NEWSLETTER FORM ===== */
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+            margin-top: var(--space-md);
+        }
+
+        .newsletter-input {
+            padding: 14px 20px;
+            border-radius: var(--radius-md);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            border: 1.5px solid transparent;
+        }
+
+        body:not(.dark) .newsletter-input {
+            background: rgba(255, 255, 255, 0.6);
+            border-color: rgba(0, 0, 0, 0.1);
+            color: #1a1a2e;
+        }
+
+        body.dark .newsletter-input {
+            background: rgba(0, 0, 0, 0.4);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(233, 30, 140, 0.2);
+        }
+
+        .newsletter-btn {
+            padding: 14px 32px;
+            border-radius: var(--radius-md);
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            font-family: inherit;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(233, 30, 140, 0.4);
+        }
+
+        /* ===== SOCIAL BUTTONS ===== */
+        .social-buttons {
+            display: flex;
+            gap: var(--space-sm);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 24px;
+            border-radius: var(--radius-full);
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .social-btn.instagram {
+            background: linear-gradient(135deg, #833AB4 0%, #E1306C 50%, #F77737 100%);
+            box-shadow: 0 6px 20px rgba(225, 48, 108, 0.35);
+        }
+
+        .social-btn.instagram:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(225, 48, 108, 0.45);
+        }
+
+        .social-btn.youtube {
+            background: linear-gradient(135deg, #FF0000 0%, #CC0000 100%);
+            box-shadow: 0 6px 20px rgba(255, 0, 0, 0.35);
+        }
+
+        .social-btn.youtube:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(255, 0, 0, 0.45);
+        }
+
+        .social-icon {
+            font-size: 1.25rem;
+        }
+
+        /* ===== SPOTIFY EMBED ===== */
+        .spotify-container {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+
+        body:not(.dark) .spotify-container {
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        body.dark .spotify-container {
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+        }
+
+        /* ===== THEME TOGGLE ===== */
+        .theme-toggle {
+            position: fixed;
+            top: var(--space-md);
+            right: var(--space-md);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            cursor: pointer;
+            z-index: 1000;
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        body:not(.dark) .theme-toggle {
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        body.dark .theme-toggle {
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+        }
+
+        .theme-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        /* Lang Select Styling */
+        .lang-select {
+            appearance: none;
+            border: none;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        body:not(.dark) .lang-select {
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            color: #000;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        body.dark .lang-select {
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: #fff;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+        }
+
+        .lang-select:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 32px rgba(233, 30, 140, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+        }
+
+        /* ===== FOOTER - ENHANCED ===== */
+        footer {
+            padding: var(--space-xl) var(--space-md);
+            text-align: center;
+            position: relative;
+            margin-top: var(--space-xl);
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(233, 30, 140, 0.3), transparent);
+        }
+
+        .footer-content {
+            max-width: 540px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-md);
+            flex-wrap: wrap;
+            margin-bottom: var(--space-md);
+        }
+
+        .footer-link {
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        body:not(.dark) .footer-link {
+            color: rgba(0, 0, 0, 0.6);
+        }
+
+        body.dark .footer-link {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-link:hover {
+            color: var(--primary);
+        }
+
+        .footer-text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            margin-top: var(--space-sm);
+        }
+
+        body:not(.dark) .footer-text {
+            color: rgba(0, 0, 0, 0.35);
+        }
+
+        body.dark .footer-text {
+            color: rgba(255, 255, 255, 0.35);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 480px) {
+            header {
+                padding: var(--space-lg) var(--space-sm) var(--space-sm);
+            }
+
+            .logo-img {
+                height: 120px;
+            }
+
+            .gradient-text {
+                font-size: 2.8rem !important;
+            }
+
+            .content-wrapper {
+                padding: 0 var(--space-sm);
+            }
+
+            .glass-card {
+                padding: var(--space-md) var(--space-sm) !important;
+                border-radius: var(--radius-md);
+            }
+
+            .landmarks-grid {
+                max-width: 260px;
+                gap: 12px;
+            }
+
+            .landmark-btn .status-icon {
+                font-size: 1.75rem;
+            }
+
+            .hero-cta {
+                padding: 16px 32px;
+                font-size: 0.95rem;
+            }
+
+            .social-btn {
+                padding: 12px 18px;
+                font-size: 0.9rem;
+            }
+
+            .theme-toggle {
+                width: 44px;
+                height: 44px;
+                top: var(--space-sm);
+                right: var(--space-sm);
+            }
+        }
+    </style>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "Team HRTMN",
+          "url": "https://teamhrtmn.nl",
+          "logo": "https://teamhrtmn.nl/logo.png",
+          "sameAs": [
+            "https://tiktok.com/@hrtmnofficial",
+            "https://instagram.com/hrtmnofficial",
+            "https://youtube.com/@hrtmnofficial"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "info@teamhrtmn.nl",
+            "contactType": "Customer Service",
+            "availableLanguage": ["Dutch", "English", "Spanish", "German"]
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "HRTMN",
+          "jobTitle": "DJ & Music Producer",
+          "genre": ["Bachata", "Merengue", "Latin Music", "Dominican Music"],
+          "url": "https://teamhrtmn.nl",
+          "sameAs": [
+            "https://tiktok.com/@hrtmnofficial",
+            "https://instagram.com/hrtmnofficial",
+            "https://youtube.com/@hrtmnofficial"
+          ],
+          "description": "International DJ bringing Bachata & Merengue vibes from TikTok Live to clubs worldwide"
+        },
+        {
+          "@type": "WebSite",
+          "name": "HRTMN",
+          "url": "https://teamhrtmn.nl",
+          "description": "International DJ bringing Bachata & Merengue vibes from TikTok Live to clubs worldwide. Musica y Buenas Vibras.",
+          "inLanguage": ["nl", "en", "es", "de"],
+          "publisher": {
+            "@type": "Organization",
+            "name": "Team HRTMN"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Superior Enhancements -->
+    <link rel="stylesheet" href="enhancements.css">
+</head>
+
+<body class="dark">
+
+    <!-- Header Controls (Lang + Theme) -->
+    <div class="header-controls-container"
+        style="position: fixed; top: 20px; right: 20px; z-index: 1000; display: flex; gap: 12px; align-items: center;">
+
+        <!-- Language Selector -->
+        <div id="language-select" onclick="cycleLang()" class="lang-select" role="button" tabindex="0"
+            aria-label="Select language"
+            style="cursor: pointer; background: none !important; border: none !important; padding: 0 !important; margin: 0 !important; box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Google Translate style icon -->
+                <path
+                    d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"
+                    fill="currentColor" />
+            </svg>
+        </div>
+
+        <!-- Theme Toggle Switch -->
+        <label class="theme-switch" aria-label="Toggle theme">
+            <input type="checkbox" id="theme-checkbox" onchange="toggleTheme()">
+            <span class="slider"></span>
+        </label>
+
+        <!-- Status Toast -->
+        <span id="translation-status"
+            style="position: absolute; top: 100%; right: 0; margin-top: 8px; font-size: 0.8rem; white-space: nowrap; pointer-events: none;"></span>
+    </div>
+
+    <div class="main-container">
+
+        <!-- Header -->
+        <header>
+            <div class="logo-container">
+                <img src="logo.png" alt="HRTMN" class="logo-img" loading="lazy">
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="content-wrapper" style="flex: 1; padding-bottom: var(--space-lg);">
+
+            <!-- Hero Section -->
+            <section style="text-align: center; padding: var(--space-sm) 0 var(--space-lg);">
+                <h1 class="gradient-text" style="font-size: 4rem; line-height: 1.1; margin-bottom: var(--space-md);">
+                    Musica y<br>Buenas Vibras
+                </h1>
+
+                <!-- TikTok Live CTA - Moved here -->
+                <a href="http://tiktok.com/@hrtmnofficial" target="_blank" rel="noopener noreferrer" class="hero-cta">
+                    <span>WATCH HRTMN LIVE</span>
+                </a>
+            </section>
+
+            <!-- Mission Section -->
+            <section class="glass-card"
+                style="padding: var(--space-lg) var(--space-md); margin-bottom: var(--space-md);">
+                <h2 class="section-title">The Goal</h2>
+
+                <!-- Description -->
+                <p id="goal-text" class="description" style="margin-bottom: var(--space-lg);">
+                    We're building something bigger than music — a global movement where Bachata & Merengue meet street
+                    culture.
+                    From late-night TikTok sessions to packed clubs worldwide, HRTMN is bringing our sound to every
+                    corner.
+                    Each landmark? A city waiting to vibe with us. This is your invitation to join the familia. 🌍🔥
+                </p>
+
+                <!-- Landmark Buttons Grid -->
+                <div class="landmarks-grid">
+                    <a href="musica-y-buenas-vibras.html" class="landmark-btn" title="Netherlands"
+                        data-tooltip="September 2026"
+                        style="background-image: url('btn-netherlands.png'); display: block; text-decoration: none;">
+                        <span class="status-icon">🎵</span>
+                    </a>
+                    <button class="landmark-btn" title="Dominican Republic" data-tooltip="2027"
+                        style="background-image: url('btn-dominican.png')" onclick="toggleInfo(this)">
+                        <span class="status-icon">❌</span>
+                    </button>
+                    <button class="landmark-btn" title="Spain" data-tooltip="2027"
+                        style="background-image: url('btn-spain.png')" onclick="toggleInfo(this)">
+                        <span class="status-icon">❌</span>
+                    </button>
+                    <button class="landmark-btn" title="Belgium" data-tooltip="2028"
+                        style="background-image: url('btn-belgium.png')" onclick="toggleInfo(this)">
+                        <span class="status-icon">❌</span>
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- Newsletter Section -->
+            <section class="glass-card"
+                style="padding: var(--space-lg) var(--space-md); margin-bottom: var(--space-md);">
+                <h2 class="section-title">🔥 Join the Movement</h2>
+                <p id="newsletter-description" class="description" style="margin-bottom: var(--space-md);">
+                    Get the inside scoop before anyone else — exclusive drops, secret shows, and early access to new
+                    tracks.
+                    No spam, just pure vibes straight to your inbox. Let's build this together! 💯
+                </p>
+
+                <!-- Coming Soon Message -->
+                <div style="text-align: center; padding: var(--space-lg) var(--space-md);">
+                    <div
+                        style="font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, #E91E8C 0%, #38BDF8 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: var(--space-sm);">
+                        Coming Soon
+                    </div>
+                    <p
+                        style="font-size: 1.1rem; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8;">
+                        Newsletter Launching January 2025
+                    </p>
+                </div>
+            </section>
+
+            <!-- Music Section -->
+            <section class="glass-card" style="padding: var(--space-lg) var(--space-md);">
+                <h2 class="section-title">🎵 My Playlist</h2>
+
+                <div class="spotify-container">
+                    <iframe style="border-radius:12px"
+                        src="https://open.spotify.com/embed/playlist/7uBaNAXbyYyPItjMJD2COh?utm_source=generator&theme=0"
+                        width="100%" height="352" frameBorder="0" allowfullscreen=""
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                        loading="lazy"></iframe>
+                </div>
+            </section>
+
+        </main>
+
+
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="mailto:info@teamhrtmn.nl" class="footer-link">Contact</a>
+                    <a href="http://tiktok.com/@hrtmnofficial" target="_blank" rel="noopener noreferrer"
+                        class="footer-link">TikTok</a>
+                    <a href="http://instagram.com/hrtmnofficial" target="_blank" rel="noopener noreferrer"
+                        class="footer-link">Instagram</a>
+                    <a href="http://youtube.com/@hrtmnofficial" target="_blank" rel="noopener noreferrer"
+                        class="footer-link">YouTube</a>
+                </div>
+                <p class="footer-text">® 2025 Team HRTMN | All Rights Reserved</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        // Toggle landmark info using a fixed popup overlay
+        function toggleInfo(button) {
+            let overlay = document.getElementById('landmark-popup-overlay');
+            let backdrop = document.getElementById('landmark-popup-backdrop');
+
+            // Create popup elements if they don't exist
+            if (!overlay) {
+                backdrop = document.createElement('div');
+                backdrop.id = 'landmark-popup-backdrop';
+                backdrop.className = 'popup-backdrop';
+                backdrop.onclick = closePopup;
+                document.body.appendChild(backdrop);
+
+                overlay = document.createElement('div');
+                overlay.id = 'landmark-popup-overlay';
+                overlay.className = 'landmark-popup-overlay';
+                document.body.appendChild(overlay);
+            }
+
+            // Get data
+            const year = button.getAttribute('data-tooltip');
+            const country = button.getAttribute('title');
+
+            // Update content
+            overlay.innerHTML = `
+                <div class="popup-year">${year}</div>
+                <div class="popup-label">${country}</div>
+            `;
+
+            // Close existing popup if any, or open new one
+            if (overlay.classList.contains('active') && overlay.getAttribute('data-active-btn') === button.title) {
+                closePopup();
+            } else {
+                // Open with new content
+                overlay.setAttribute('data-active-btn', button.title);
+                backdrop.classList.add('active');
+                overlay.classList.add('active');
+            }
+        }
+
+        function closePopup() {
+            const overlay = document.getElementById('landmark-popup-overlay');
+            const backdrop = document.getElementById('landmark-popup-backdrop');
+            if (overlay) {
+                overlay.classList.remove('active');
+                overlay.removeAttribute('data-active-btn');
+            }
+            if (backdrop) backdrop.classList.remove('active');
+        }
+
+        // Theme Toggle
+        function toggleTheme() {
+            const body = document.body;
+            const checkbox = document.getElementById('theme-checkbox');
+
+            body.classList.toggle('dark');
+
+            // Sync checkbox with theme
+            if (checkbox) {
+                checkbox.checked = body.classList.contains('dark');
+            }
+
+            localStorage.setItem('theme', body.classList.contains('dark') ? 'dark' : 'light');
+        }
+
+        // Language Cycling
+        const languages = ['', 'nl', 'es', 'en', 'de', 'fr', 'pt'];
+        let currentLangIndex = 0;
+
+        function cycleLang() {
+            currentLangIndex = (currentLangIndex + 1) % languages.length;
+            const lang = languages[currentLangIndex];
+            translateContent(lang);
+        }
+
+        // Check saved theme
+        const savedTheme = localStorage.getItem('theme');
+        const checkbox = document.getElementById('theme-checkbox');
+        if (savedTheme === 'light') {
+            document.body.classList.remove('dark');
+            if (checkbox) checkbox.checked = false;
+        } else {
+            // Default is dark mode
+            if (checkbox) checkbox.checked = true;
+        }
+
+        // Newsletter Form Handler - Brevo Integration
+        async function handleNewsletter(event) {
+            event.preventDefault();
+            const email = document.getElementById('newsletter-email').value;
+            const status = document.getElementById('newsletter-status');
+            const submitBtn = event.target.querySelector('button[type="submit"]');
+
+            // Disable button and show loading
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Subscribing...';
+            status.textContent = '';
+
+            try {
+                // Call Netlify Function
+                const response = await fetch('/.netlify/functions/subscribe', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ email })
+                });
+
+                const data = await response.json();
+
+                if (response.ok && data.success) {
+                    // Success!
+                    status.textContent = '🔥 Welcome to the familia! Check your inbox.';
+                    status.style.color = '#4ade80';
+                    document.getElementById('newsletter-form').reset();
+                } else {
+                    // Error
+                    status.textContent = data.error || 'Something went wrong. Try again!';
+                    status.style.color = '#ef4444';
+                }
+            } catch (error) {
+                console.error('Newsletter error:', error);
+                status.textContent = '❌ Connection error. Please try again.';
+                status.style.color = '#ef4444';
+            } finally {
+                // Re-enable button
+                submitBtn.disabled = false;
+                submitBtn.textContent = "I'm In! 🚀";
+
+                // Clear message after 5 seconds
+                setTimeout(() => {
+                    status.textContent = '';
+                }, 5000);
+            }
+        }
+
+        // Full Page Translation System - Pre-cached for Speed
+        const translations = {
+            en: {
+                goalTitle: "The Goal",
+                goalText: "We're building something bigger than music — a global movement where Bachata & Merengue meet street culture. From late-night TikTok sessions to packed clubs worldwide, HRTMN is bringing our sound to every corner. Each landmark? A city waiting to vibe with us. This is your invitation to join the familia. 🌍🔥",
+                translateLabel: "🌍 Translate to...",
+                newsletterTitle: "🔥 Join the Movement",
+                newsletterText: "Get the inside scoop before anyone else — exclusive drops, secret shows, and early access to new tracks. No spam, just pure vibes straight to your inbox. Let's build this together! 💯",
+                newsletterPlaceholder: "your.email@example.com",
+                newsletterBtn: "I'm In! 🚀",
+                newsletterSuccess: "🔥 Welcome to the familia! Check your inbox to confirm.",
+                playlistTitle: "🎵 My Playlist",
+                footerContact: "Contact",
+                footerCopyright: "® 2025 Team HRTMN | All Rights Reserved"
+            },
+            nl: {
+                goalTitle: "Het Doel",
+                goalText: "We bouwen iets groters dan muziek — een wereldwijde beweging waar Bachata & Merengue straatcultuur ontmoeten. Van late TikTok-sessies tot uitverkochte clubs wereldwijd, HRTMN brengt onze sound naar elke hoek. Elk landmark? Een stad die wacht om met ons te vibes. Dit is jouw uitnodiging om deel te worden van de familia. 🌍🔥",
+                translateLabel: "🌍 Vertaal naar...",
+                newsletterTitle: "🔥 Word Lid van de Beweging",
+                newsletterText: "Krijg als eerste de inside scoop — exclusieve drops, geheime shows en vroege toegang tot nieuwe tracks. Geen spam, alleen pure vibes direct in je inbox. Laten we dit samen bouwen! 💯",
+                newsletterPlaceholder: "jouw.email@voorbeeld.nl",
+                newsletterBtn: "Ik Doe Mee! 🚀",
+                newsletterSuccess: "🔥 Welkom bij de familia! Check je inbox voor bevestiging.",
+                playlistTitle: "🎵 Mijn Playlist",
+                footerContact: "Contact",
+                footerCopyright: "® 2025 Team HRTMN | Alle Rechten Voorbehouden"
+            },
+            es: {
+                goalTitle: "El Objetivo",
+                goalText: "Estamos construyendo algo más grande que la música — un movimiento global donde Bachata y Merengue se encuentran con la cultura callejera. Desde sesiones nocturnas en TikTok hasta clubes llenos en todo el mundo, HRTMN lleva nuestro sonido a cada rincón. ¿Cada landmark? Una ciudad esperando vibrar con nosotros. Esta es tu invitación para unirte a la familia. 🌍🔥",
+                translateLabel: "🌍 Traducir a...",
+                newsletterTitle: "🔥 Únete al Movimiento",
+                newsletterText: "Obtén la primicia antes que nadie — lanzamientos exclusivos, shows secretos y acceso anticipado a nuevos tracks. Sin spam, solo puras vibras directo a tu inbox. ¡Construyamos esto juntos! 💯",
+                newsletterPlaceholder: "tu.email@ejemplo.com",
+                newsletterBtn: "¡Estoy Dentro! 🚀",
+                newsletterSuccess: "🔥 ¡Bienvenido a la familia! Revisa tu inbox para confirmar.",
+                playlistTitle: "🎵 Mi Playlist",
+                footerContact: "Contacto",
+                footerCopyright: "® 2025 Team HRTMN | Todos los Derechos Reservados"
+            },
+            de: {
+                goalTitle: "Das Ziel",
+                goalText: "Wir bauen etwas Größeres als Musik — eine globale Bewegung, wo Bachata & Merengue auf Straßenkultur treffen. Von nächtlichen TikTok-Sessions bis zu vollen Clubs weltweit, HRTMN bringt unseren Sound in jede Ecke. Jedes Landmark? Eine Stadt, die darauf wartet, mit uns zu viben. Das ist deine Einladung, Teil der Familia zu werden. 🌍🔥",
+                translateLabel: "🌍 Übersetzen nach...",
+                newsletterTitle: "🔥 Werde Teil der Bewegung",
+                newsletterText: "Erhalte die Insider-Infos vor allen anderen — exklusive Drops, geheime Shows und frühen Zugang zu neuen Tracks. Kein Spam, nur pure Vibes direkt in deine Inbox. Lass uns das zusammen aufbauen! 💯",
+                newsletterPlaceholder: "deine.email@beispiel.de",
+                newsletterBtn: "Ich Bin Dabei! 🚀",
+                newsletterSuccess: "🔥 Willkommen in der Familia! Check deine Inbox zur Bestätigung.",
+                playlistTitle: "🎵 Meine Playlist",
+                footerContact: "Kontakt",
+                footerCopyright: "® 2025 Team HRTMN | Alle Rechte Vorbehalten"
+            },
+            fr: {
+                goalTitle: "L'Objectif",
+                goalText: "Nous construisons quelque chose de plus grand que la musique — un mouvement mondial où Bachata & Merengue rencontrent la culture de rue. Des sessions TikTok nocturnes aux clubs bondés du monde entier, HRTMN apporte notre son à chaque coin. Chaque landmark ? Une ville qui attend de vibrer avec nous. C'est ton invitation à rejoindre la familia. 🌍🔥",
+                translateLabel: "🌍 Traduire en...",
+                newsletterTitle: "🔥 Rejoins le Mouvement",
+                newsletterText: "Obtiens l'info en avant-première — drops exclusifs, shows secrets et accès anticipé aux nouveaux tracks. Pas de spam, que des pures vibes directement dans ta boîte. Construisons ça ensemble ! 💯",
+                newsletterPlaceholder: "ton.email@exemple.fr",
+                newsletterBtn: "Je Suis Dedans ! 🚀",
+                newsletterSuccess: "🔥 Bienvenue dans la familia ! Vérifie ta boîte pour confirmer.",
+                playlistTitle: "🎵 Ma Playlist",
+                footerContact: "Contact",
+                footerCopyright: "® 2025 Team HRTMN | Tous Droits Réservés"
+            },
+            pt: {
+                goalTitle: "O Objetivo",
+                goalText: "Estamos construindo algo maior que música — um movimento global onde Bachata & Merengue encontram a cultura de rua. De sessões noturnas no TikTok a clubes lotados pelo mundo, HRTMN traz nosso som para cada canto. Cada landmark? Uma cidade esperando vibrar conosco. Este é seu convite para se juntar à família. 🌍🔥",
+                translateLabel: "🌍 Traduzir para...",
+                newsletterTitle: "🔥 Junte-se ao Movimento",
+                newsletterText: "Receba a informação antes de todos — lançamentos exclusivos, shows secretos e acesso antecipado a novas faixas. Sem spam, apenas vibrações puras direto na sua caixa. Vamos construir isso juntos! 💯",
+                newsletterPlaceholder: "seu.email@exemplo.com.br",
+                newsletterBtn: "Estou Dentro! 🚀",
+                newsletterSuccess: "🔥 Bem-vindo à família! Verifique sua caixa para confirmar.",
+                playlistTitle: "🎵 Minha Playlist",
+                footerContact: "Contato",
+                footerCopyright: "® 2025 Team HRTMN | Todos os Direitos Reservados"
+            }
+        };
+
+        function translateContent(lang) {
+            if (!lang || !translations[lang]) {
+                // Reset to English
+                lang = 'en';
+                document.getElementById('language-select').value = '';
+            }
+
+            const t = translations[lang];
+            const statusEl = document.getElementById('translation-status');
+
+            // Instant translation - NO DELAY
+            // Update all text elements
+            document.querySelector('.section-title').textContent = t.goalTitle;
+            document.getElementById('goal-text').textContent = t.goalText;
+            document.querySelectorAll('.section-title')[1].textContent = t.newsletterTitle;
+            document.getElementById('newsletter-description').textContent = t.newsletterText;
+            document.getElementById('newsletter-email').placeholder = t.newsletterPlaceholder;
+            document.querySelector('.newsletter-btn').textContent = t.newsletterBtn;
+            document.querySelectorAll('.section-title')[2].textContent = t.playlistTitle;
+            document.querySelectorAll('.footer-link')[0].textContent = t.footerContact;
+            document.querySelector('.footer-text').textContent = t.footerCopyright;
+
+            // Update language selector first option
+            document.querySelector('#language-select option[value=""]').textContent = t.translateLabel;
+
+            // Show brief success message
+            statusEl.textContent = '✓';
+            statusEl.style.color = '#4ade80';
+
+            setTimeout(() => {
+                statusEl.textContent = '';
+            }, 1000);
+        }
+    </script>
+
+</body>
+
+</html>
